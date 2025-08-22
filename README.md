@@ -26,7 +26,7 @@ This code repository was tested on the following computers:
 
 - Windows 11
 
-At the time of creation, this code was built using `Python 3.13.7``
+At the time of creation, this code was built using `Python 3.13.7`
 
 ### Installation
 
@@ -59,10 +59,13 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-5. Run the module
+5. Run the scripts
 
 ```bash
-python main.py
+python tasks/hello_world.py
+python tasks/theory_of_mind.py
+python tasks/gsm8k.py
+...
 ```
 
 ## Walkthrough
